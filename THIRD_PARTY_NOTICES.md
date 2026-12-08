@@ -55,3 +55,5 @@ What was ported, and how it was changed:
 - `tests/fixtures/ecoMAX860P2-N`: the values of the fake module of the
   tests (`test/fixtures/econet.js`), identifiers replaced; the alarm names of
   `tests/fixtures/ecoMAX810P-L/rmAlarmsNames.json` (`src/i18n.js`).
+
+Plum and its logo are trademarks of PLUM sp. z o.o. This integration is unofficial and is not affiliated with, endorsed or sponsored by PLUM sp. z o.o.

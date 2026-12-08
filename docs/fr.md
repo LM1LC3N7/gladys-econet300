@@ -187,3 +187,5 @@ secret.
 Le protocole local est porté de
 [ecoNET-300-Home-Assistant-Integration](https://github.com/jontofront/ecoNET-300-Home-Assistant-Integration)
 (jontofront et contributeurs, licence MIT) ; voir THIRD_PARTY_NOTICES.md.
+
+Plum et son logo sont des marques de PLUM sp. z o.o. Cette intégration est non officielle, sans lien avec PLUM sp. z o.o. ni approuvée par PLUM sp. z o.o.

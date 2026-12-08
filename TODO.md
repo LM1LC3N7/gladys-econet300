@@ -182,3 +182,4 @@ to date at the end of every milestone.
 - r4 m13: at 700 ms per request a scene of 3 commands is confirmed with only 35 ms to spare (4.265 s for a
   4.3 s deadline); on a real module it will often end as "sent, without confirmation". Say "about 700 ms" in
   the docs.
+- 2026-12-08 — Logo: permitted; no terms or trademark page on https://plum.pl (footer: Plum © 2026, privacy policy, warranty terms only; no clause on logos); logo = https://plum.pl/wp-content/uploads/2023/11/logo-dark-color.svg (header logo); holder PLUM sp. z o.o. read in https://plum.pl/polityka-prywatnosci/ (ecoNET300 is a Plum module).

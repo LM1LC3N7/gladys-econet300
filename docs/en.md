@@ -175,3 +175,5 @@ than the interval), the stop sent from Gladys. No secret.
 The local protocol is ported from
 [ecoNET-300-Home-Assistant-Integration](https://github.com/jontofront/ecoNET-300-Home-Assistant-Integration)
 (jontofront and contributors, MIT License); see THIRD_PARTY_NOTICES.md.
+
+Plum and its logo are trademarks of PLUM sp. z o.o. This integration is unofficial and is not affiliated with, endorsed or sponsored by PLUM sp. z o.o.
